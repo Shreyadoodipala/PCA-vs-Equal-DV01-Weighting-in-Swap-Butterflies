@@ -1,0 +1,5 @@
+__pycache__
+
+data/raw/
+data/processed/curve_inputs_libor.csv
+data/processed/curve_inputs_sofr.csv
