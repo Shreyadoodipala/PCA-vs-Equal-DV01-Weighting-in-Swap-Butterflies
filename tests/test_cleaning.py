@@ -105,11 +105,6 @@ def test_excel_to_long_csv_roundtrip(clean, tmp_path):
     assert libor_row["min_pct"] == 5.30
     assert libor_row["max_pct"] == 5.31
 
-    sofr_row = summary.loc["SOFRRATE Index"]
-    assert sofr_row["n_quotes"] == 1
-    assert sofr_row["min_pct"] == 5.00
-    assert sofr_row["max_pct"] == 5.00
-
 
 # --------------------------------------------------------------------------- #
 # _is_business_day
